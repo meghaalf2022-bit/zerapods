@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zerapods – Modern Audio, Wearables &amp; Everyday Tech</title>
+    <meta
+      name="description"
+      content="Explore Zerapods wireless earbuds, smartwatches, speakers, GaN chargers, power banks, and everyday electronic accessories priced in Indian rupees."
+    />
+    <meta name="theme-color" content="#0B1120" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Zerapods" />
+    <meta property="og:title" content="Zerapods – Modern Audio, Wearables &amp; Everyday Tech" />
+    <meta
+      property="og:description"
+      content="Explore Zerapods wireless earbuds, smartwatches, speakers, GaN chargers, power banks, and everyday electronic accessories."
+    />
+    <meta property="og:image" content="./images/hero-showcase.svg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Zerapods – Modern Audio, Wearables &amp; Everyday Tech" />
+    <meta
+      name="twitter:description"
+      content="Explore Zerapods wireless earbuds, smartwatches, speakers, GaN chargers, power banks, and everyday electronic accessories."
+    />
+    <meta name="twitter:image" content="./images/hero-showcase.svg" />
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Apply stored theme before first paint to avoid flash -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('zerapods-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (stored === 'dark' || (!stored && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {
+          /* ignore storage errors */
+        }
+      })();
+    </script>
+
+    <!-- Structured Data (Store) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Store",
+        "name": "Zerapods",
+        "description": "Online catalog for Zerapods wireless earbuds, smartwatches, speakers, chargers, power banks, and accessories.",
+        "currenciesAccepted": "INR"
+      }
+    </script>
+  </head>
+  <body class="bg-white text-[#0B1120] antialiased selection:bg-[#2563EB] selection:text-white dark:bg-[#070B14] dark:text-[#F1F5F9]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

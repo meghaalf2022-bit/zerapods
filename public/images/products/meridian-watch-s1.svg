@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#DCE4EF"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="200" y1="130" x2="400" y2="350" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="50%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#0B1120" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="600" height="480" fill="url(#bg)"/>
+  <ellipse cx="300" cy="422" rx="95" ry="12" fill="#0B1120" fill-opacity="0.1"/>
+  <g filter="url(#sh)">
+    <!-- Strap top/bottom -->
+    <rect x="242" y="42" width="116" height="98" rx="18" fill="#1E293B"/>
+    <rect x="242" y="340" width="116" height="98" rx="18" fill="#1E293B"/>
+    <circle cx="300" cy="396" r="5" fill="#0B1120"/>
+    <circle cx="300" cy="416" r="5" fill="#0B1120"/>
+    <!-- Case -->
+    <rect x="206" y="124" width="188" height="232" rx="52" fill="url(#frame)" stroke="#64748B" stroke-width="2"/>
+    <!-- Crown & button -->
+    <rect x="394" y="188" width="12" height="40" rx="5" fill="#2563EB"/>
+    <rect x="394" y="248" width="8" height="32" rx="4" fill="#475569"/>
+    <!-- Screen -->
+    <rect x="220" y="138" width="160" height="204" rx="42" fill="#070B14"/>
+    <!-- Minimalist digital watch face -->
+    <circle cx="300" cy="240" r="58" stroke="#1E3A8A" stroke-width="8"/>
+    <path d="M300 182 A58 58 0 0 1 358 240" stroke="#3B82F6" stroke-width="8" stroke-linecap="round"/>
+    <text x="300" y="236" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="28" font-weight="600">09:41</text>
+    <text x="300" y="259" text-anchor="middle" fill="#60A5FA" font-family="system-ui, sans-serif" font-size="11" font-weight="500" letter-spacing="1.5">THU 31</text>
+    <rect x="278" y="302" width="44" height="4" rx="2" fill="#334155"/>
+    <rect x="278" y="302" width="32" height="4" rx="2" fill="#3B82F6"/>
+  </g>
+</svg>
